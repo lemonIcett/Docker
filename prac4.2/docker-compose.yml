@@ -1,0 +1,10 @@
+services:
+  mongo:
+    image: mongo
+
+  app:
+    build: ./app
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongo
